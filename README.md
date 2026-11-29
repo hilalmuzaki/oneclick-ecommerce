@@ -14,28 +14,18 @@ Template for an e-commerce website with a simple setup for a non-tech client.
 -   Order Management
 -   User Management
 
-## Tech Stack & Icon in this Repository
-- React jsx
+## Tech Stack Foundation
+- Laravel 12
+- Filament v4
+- React
 - Tailwind CSS
 - Heroicon
 - Hugeicon
 
-## Setup Guide
-
-### 1. Install via Composer (Recommended)
-
-Jika sudah terdaftar di Packagist:
+## 1. How to use this template?
 ```bash
-composer create-project hilalmuzaki/oneclick-ecommerce nama-project
-cd nama-project
-npm install
-npm run build
-```
-
-Atau install langsung dari repository GitHub (tanpa Packagist):
-```bash
-composer create-project --repository='{"type":"vcs","url":"https://github.com/hilalmuzaki/oneclick-ecommerce"}' hilalmuzaki/oneclick-ecommerce nama-project
-cd nama-project
+composer create-project hilalmuzaki/oneclick-ecommerce project-name
+cd project-name
 npm install
 npm run build
 ```
