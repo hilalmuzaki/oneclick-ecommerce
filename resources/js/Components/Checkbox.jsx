@@ -1,0 +1,12 @@
+export default function Checkbox({ className = "", ...props }) {
+    return (
+        <input
+            {...props}
+            type="checkbox"
+            className={
+                "rounded-sm lg:rounded-md bg-transparent border-black1 shadow-sm focus:ring-primary text-black1 " +
+                className
+            }
+        />
+    );
+}
