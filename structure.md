@@ -1,0 +1,229 @@
+| app
+     | Filament
+          | Resources
+               | Posts
+                    | Pages
+                         | CreatePost.php
+                         | EditPost.php
+                         | ListPosts.php
+                    | Schemas
+                         | PostForm.php
+                    | Tables
+                         | PostsTable.php
+                    | PostResource.php
+          | Seller
+               | Pages
+                    | Auth
+                         | Login.php
+                         | Register.php
+                    | SellerProfile.php
+     | Http
+          | Controllers
+               | Auth
+                    | AuthenticatedSessionController.php
+                    | ConfirmablePasswordController.php
+                    | EmailVerificationNotificationController.php
+                    | EmailVerificationPromptController.php
+                    | NewPasswordController.php
+                    | PasswordController.php
+                    | PasswordResetLinkController.php
+                    | RegisteredUserController.php
+                    | VerifyEmailController.php
+               | CartController.php
+               | Controller.php
+               | FavouriteController.php
+               | InternalUserController.php
+               | PostController.php
+               | ProfileController.php
+               | PublicAccessController.php
+               | SellerController.php
+          | Middleware
+               | EnsureSellerAddressIsComplete.php
+               | HandleInertiaRequests.php
+          | Requests
+               | Auth
+                    | LoginRequest.php
+               | ProfileAddressUpdateRequest.php
+               | ProfileUpdateRequest.php
+     | Models
+          | Post.php
+          | Seller.php
+          | User.php
+     | Notifications
+          | SellerVerifyEmail.php
+     | Providers
+          | Filament
+               | SellerPanelProvider.php
+          | AppServiceProvider.php
+| bootstrap
+     | cache
+          | packages.php
+          | services.php
+     | app.php
+     | providers.php
+| config
+     | app.php
+     | auth.php
+     | blade-hugeicons.php
+     | cache.php
+     | database.php
+     | filament.php
+     | filesystems.php
+     | logging.php
+     | mail.php
+     | queue.php
+     | services.php
+     | session.php
+| database
+     | factories
+          | UserFactory.php
+     | migrations
+          | 0001_01_01_000000_create_users_table.php
+          | 0001_01_01_000001_create_cache_table.php
+          | 0001_01_01_000002_create_jobs_table.php
+          | 2026_11_27_113700_create_sellers_table.php
+          | 2026_11_27_113740_create_posts_table.php
+     | seeders
+          | DatabaseSeeder.php
+          | PostSeeder.php
+          | SellerSeeder.php
+     | .gitignore
+| node_modules
+| public
+     | css
+          | filament
+               | filament
+                    | app.css
+     | fonts
+          | filament
+               | filament
+                    | inter
+     | images
+          | logo-pasar-mahasiswa.webp
+     | js
+          | filament
+     | .htaccess
+     | favicon.ico
+     | index.php
+     | robots.txt
+| resources
+     | css
+          | app.css
+     | js
+          | Components
+               | ApplicationLogo.jsx
+               | CardCategory.jsx
+               | Checkbox.jsx
+               | CTAPrimaryButton.jsx
+               | CTASecondaryButton.jsx
+               | DangerButton.jsx
+               | Dropdown.jsx
+               | InputError.jsx
+               | InputLabel.jsx
+               | Modal.jsx
+               | NavLink.jsx
+               | PostCard.jsx
+               | PrimaryButton.jsx
+               | ResponsiveNavLink.jsx
+               | SearchAutocompleteInput.jsx
+               | SecondaryButton.jsx
+               | TextInput.jsx
+               | TextInput2.jsx
+          | Layouts
+               | AuthenticatedLayout.jsx
+               | GuestLayout.jsx
+          | Navigations
+               | Primary.jsx
+          | Pages
+               | Auth
+                    | ConfirmPassword.jsx
+                    | ForgotPassword.jsx
+                    | Login.jsx
+                    | Register.jsx
+                    | ResetPassword.jsx
+                    | VerifyEmail.jsx
+               | Profile
+                    | Partials
+                         | Address.jsx
+                         | DeleteUserForm.jsx
+                         | UpdatePasswordForm.jsx
+                         | UpdateProfileInformationForm.jsx
+                    | Edit.jsx
+               | PublicAccess
+                    | Home
+                         | Section
+                              | Hero.jsx
+                              | PostsList.jsx
+                         | Home.jsx
+                    | Posts
+                         | Section
+                              | Section1.jsx
+                              | Section2.jsx
+                              | Section3.jsx
+                              | Section4.jsx
+                              | Section5.jsx
+                         | Show.jsx
+                    | Cart.jsx
+                    | Favourites.jsx
+                    | Notification.jsx
+                    | Results.jsx
+               | Dashboard.jsx
+               | Welcome.jsx
+          | Utils
+               | formatters.js
+          | app.jsx
+          | bootstrap.js
+     | views
+          | app.blade.php
+| routes
+     | auth.php
+     | console.php
+     | web.php
+| storage
+     | app
+          | private
+          | public
+     | framework
+          | cache
+          | sessions
+          | testing
+          | views
+     | logs
+| tests
+     | Feature
+          | Auth
+               | AuthenticationTest.php
+               | EmailVerificationTest.php
+               | PasswordConfirmationTest.php
+               | PasswordResetTest.php
+               | PasswordUpdateTest.php
+               | RegistrationTest.php
+          | CartAndFavouritesTest.php
+          | ExampleTest.php
+          | PostSearchTest.php
+          | ProfileTest.php
+          | SellerLocationMiddlewareTest.php
+     | Unit
+          | ExampleTest.php
+     | TestCase.php
+| vendor
+| .editorconfig
+| .env
+| .env.example
+| .gitattributes
+| .gitignore
+| artisan
+| BACA-DULU.txt
+| composer.json
+| composer.lock
+| jsconfig.json
+| MULAI.bat
+| package.json
+| package-lock.json
+| PANDUAN-PORTABLE.md
+| phpunit.xml
+| postcss.config.js
+| README.md
+| SIAPKAN-PORTABLE.bat
+| tailwind.config.js
+| vite.config.js
